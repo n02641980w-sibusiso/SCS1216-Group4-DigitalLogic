@@ -19,8 +19,8 @@
 
 
 -  record mapping, README and AI use log :
-- [Name]
 -Nokutenda Celine Chimbiro
+-Keith Black
 
 Gerald Nyasha Koto 
 
