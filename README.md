@@ -11,6 +11,7 @@ Members:
 - Nokutenda Celine Chimbiro, N02643329B
 - Vongai Mutepfe, N02641069Y
 - Makwelo Mayibongwe, N02641720K
+- Ashley Masache, N02645970X
 
 Research question: Do simplified barrier rule for a ZINARA toll gate open the barrier in exactly the same cases as the original rule, on all the 16 input combinations and on real toll gate records?
 
