@@ -1,7 +1,7 @@
 # Team plan
 - expression parser and truth-table code :
-- [Name]
-- 
+- Artwell
+- Mayibongwe
 
   
 - simplifier check and Logisim circuit :
