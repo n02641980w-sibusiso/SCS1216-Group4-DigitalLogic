@@ -21,8 +21,7 @@
 -  record mapping, README and AI use log :
 - Nokutenda Celine Chimbiro
 - Keith Black
-
-Gerald Nyasha Koto 
+- Gerald Nyasha Koto 
 
 
 Meetings: Tuesdays and Fridays, 30 minutes.
