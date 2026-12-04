@@ -1,18 +1,18 @@
 # Team plan
 - expression parser and truth-table code :
-- Artwell
-- Mayibongwe
+- Artwell Chinyamakobvu
+- Makwelo Mayibongwe
 
   
 - simplifier check and Logisim circuit :
-- Zolile
+- Zolile Sibanda
 - Rusike Mitchelle 
 
 
 
 -  dataset, sources and hand-made truth table :
-- Ashley
-- Vongai
+- Ashley Masache
+- Vongai Mutepfe
 
 
 
