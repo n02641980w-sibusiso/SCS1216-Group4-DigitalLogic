@@ -14,7 +14,6 @@ Members:
 - Ashley Masache, N02645970X
 - Keith Black, N02647247Y
 - Gerald Koto, N02647409G
-- 
 
 
 
