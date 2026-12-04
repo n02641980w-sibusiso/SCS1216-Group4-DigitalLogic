@@ -5,7 +5,6 @@
 
   
 - simplifier check and Logisim circuit :
-- Vongai
 - Zolile
 - Rusike Mitchelle 
 
@@ -13,6 +12,7 @@
 
 -  dataset, sources and hand-made truth table :
 - Ashley
+- Vongai
 
 
 
