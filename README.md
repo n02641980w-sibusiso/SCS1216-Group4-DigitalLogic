@@ -6,7 +6,7 @@ Group 4 | SCS 1216 | Topic 4: Digital Logic
 
 Members:
 - [Name], [reg. no.]
-- Zolile, N02647017P
+- Zolile Sibanda, N02647017P
 - Rusike Mitchelle,N02643809S
 - Nokutenda Celine Chimbiro, N02643329B
 - Vongai Mutepfe, N02641069Y
