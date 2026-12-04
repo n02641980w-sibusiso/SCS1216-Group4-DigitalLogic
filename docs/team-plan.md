@@ -1,12 +1,12 @@
 # Team plan
 - expression parser and truth-table code :
 - [Name]
-- Zolile
+- 
 
   
 - simplifier check and Logisim circuit :
 - [Name]
-
+- Zolile
 
 
 
