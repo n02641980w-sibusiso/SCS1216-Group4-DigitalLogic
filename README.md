@@ -10,7 +10,7 @@ Members:
 - Rusike Mitchelle,N02643809S
 - Nokutenda Celine Chimbiro, N02643329B
 - Vongai Mutepfe, N02641069Y
-- Makwelo Mayibongwe, N02641720K
+- Mayibongwe Makwelo, N02641720K
 - Ashley Masache, N02645970X
 - Keith Black, N02647247Y
 - Gerald Koto, N02647409G
