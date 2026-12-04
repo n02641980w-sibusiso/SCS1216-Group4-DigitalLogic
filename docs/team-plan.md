@@ -7,6 +7,7 @@
 - simplifier check and Logisim circuit :
 - [Name]
 - Zolile
+- Rusike Mitchelle 
 
 
 
