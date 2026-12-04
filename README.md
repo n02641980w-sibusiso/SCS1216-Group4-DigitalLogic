@@ -25,4 +25,3 @@ Objectives are:
 1. To build a tool that prints the truth table for the barrier rule and draw the circuit in the Logisim-evolution.
 2. To make use of  a portion of a public toll dataset into inputs and run both the original and simplified rules on every record that is utilized.
 3. To evaluate by comparing the simplified rule against the original rule on all 16 table rows and on 20 sampled records, and also by counting gates in each circuit.
-4. Success is archives if the tool matches our hand-made table, with no disagreements.
