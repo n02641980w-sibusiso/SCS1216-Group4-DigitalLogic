@@ -13,6 +13,10 @@ Members:
 - Makwelo Mayibongwe, N02641720K
 - Ashley Masache, N02645970X
 - Keith Black, N02647247Y
+- Gerald Koto, N02647409G
+- 
+
+
 
 Research question: Do simplified barrier rule for a ZINARA toll gate open the barrier in exactly the same cases as the original rule, on all the 16 input combinations and on real toll gate records?
 
