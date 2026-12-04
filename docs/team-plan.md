@@ -20,7 +20,9 @@
 
 -  record mapping, README and AI use log :
 - [Name]
--Nokutenda Celine Chimbiro 
+-Nokutenda Celine Chimbiro
+
+Gerald Nyasha Koto 
 
 
 Meetings: Tuesdays and Fridays, 30 minutes.
