@@ -5,7 +5,7 @@ SCS1216 Group 4: Boolean toll-gate barrier checker for ZINARA (Open Only When Pa
 Group 4 | SCS 1216 | Topic 4: Digital Logic
 
 Members:
-- [Name], [reg. no.]
+- Artwell Chinyamakobvu , N02642688M
 - Zolile Sibanda, N02647017P
 - Rusike Mitchelle,N02643809S
 - Nokutenda Celine Chimbiro, N02643329B
